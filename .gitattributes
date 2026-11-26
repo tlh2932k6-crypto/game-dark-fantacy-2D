@@ -1,0 +1,27 @@
+# Chuẩn hóa xuống dòng và định dạng file cho dự án Unity trên GitHub
+* text=auto eol=lf
+
+# Mã nguồn C# và tài liệu
+*.cs text diff=csharp
+*.md text
+*.json text
+*.txt text
+*.shader text
+*.cginc text
+
+# Unity YAML files
+*.unity text merge=unityyamlmerge eol=lf
+*.prefab text merge=unityyamlmerge eol=lf
+*.mat text merge=unityyamlmerge eol=lf
+*.asset text merge=unityyamlmerge eol=lf
+*.meta text merge=unityyamlmerge eol=lf
+
+# File nhị phân (Hình ảnh, Font, Âm thanh)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
